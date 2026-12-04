@@ -4,8 +4,7 @@
 
 **Land of Despair** is a fan-made adventure add-on for **Legacy**, the first-person
 party RPG / dungeon crawler for handhelds by the Hungarian studio
-[Redshift](http://www.redshift.hu). It was created in 2006 by Andiweli
-(Starfish Design & Gamestudio) and sold through Handango and ClickGamer for
+[Redshift](http://www.redshift.hu). It was created in 2006 by me (former Starfish Design & Gamestudio) and sold through Handango and ClickGamer for
 Palm OS, Windows Mobile (Pocket PC) and Symbian.
 
 After almost twenty years it turned up again in the depths of an old hard drive,
