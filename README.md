@@ -36,17 +36,15 @@ with evil emperors, tricky mazes, powerful quests and dark worlds.
 | 1.0 | July 2006 | Only the trial survives: `trial/LoD_Trial_1.0_July2006.zip` |
 | 1.1, 1.2 | 2006 | Lost |
 | 1.3 | 6 August 2006 | Original full version: `full/LoD-Legacy Release 1.3.zip`, trial in `trial/LoD_Trial_1.3_August2006.zip` |
-| 1.4 | 2026 | `full/LoD-Legacy Release 1.4.zip`: 1.3 cleaned up with the Legacy Editor (6 invalid objects removed) |
-| **1.5** | 2026 | `full/LoD-Legacy Release 1.5.zip`: *Witch Key* quest fixed (latest version) |
+| **1.4** | 2026 | `full/LoD-Legacy Release 1.4.zip`: 1.3 cleaned up with the Legacy Editor (6 invalid objects removed), latest version |
 
-**1.5 fixes a quest bug from 2006:** if you used the witch's key on the gate of
-Krs'neghar before you talked to the witch again, the *Witch Key* quest could
-no longer be solved. The release notes and the changelog are in the 1.5 zip.
+> **Version 1.4** uses the newer world format of Legacy 1.05, so Legacy 1.05 is
+> probably required. If it does not load on your device, use version 1.3.
 
-> **1.4 and 1.5 are not yet tested in the game.** They have only been checked
-> in the Legacy Editor. They use the newer world format of Legacy 1.05, so
-> Legacy 1.05 is probably required. If they do not load on your device, use
-> version 1.3.
+> **Known issue in 1.3 and 1.4: the *Witch Key* quest.** Bring the key to the witch
+> in the Eastern Swamp **before** you use it on the gate of Krs'neghar. The gate
+> uses up the key, and the witch will not accept the quest as solved
+> afterwards.
 
 Version **1.3** is the last version released back then. Its first map is
 byte-identical to the one in the 1.3 trial. It was built two hours after that
@@ -66,8 +64,7 @@ and the `.sis` each contain a byte-identical copy of the `.pdb`.
 
 | File | Contents |
 |---|---|
-| `LoD-Legacy Release 1.5.zip` | **Version 1.5** (latest): `LoD_1.5.pdb` / `.cab` / `.sis`, release notes, changelog |
-| `LoD-Legacy Release 1.4.zip` | Version 1.4: `LoD_1.4.pdb` / `.cab` / `.sis`, release notes |
+| `LoD-Legacy Release 1.4.zip` | **Version 1.4** (latest): `LoD_1.4.pdb` / `.cab` / `.sis`, release notes |
 | `LoD-Legacy Release 1.3.zip` | Version 1.3, the original full version of 2006: `LoD_Full.pdb` / `.cab` / `.sis` |
 
 Each zip contains one package per platform:
