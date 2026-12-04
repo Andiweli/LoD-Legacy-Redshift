@@ -1,4 +1,4 @@
-# Land of Despair – an add-on for Redshift's *Legacy*
+# <img width="50" height="50" alt="image" src="https://github.com/user-attachments/assets/4ea83beb-2f13-4ff6-b82b-a327a2e3cb63" /> Land of Despair – an add-on for Redshift's *Legacy*
 
 <div align="center">
 <img width="800" height="480" alt="image" src="https://github.com/user-attachments/assets/dfb78bed-402f-436b-80d8-016632ab92e3" />
