@@ -1,6 +1,8 @@
-# Land of Despair – an add-on for Redshift's *Legacy*
+# <img width="50" height="50" alt="image" src="https://github.com/user-attachments/assets/4ea83beb-2f13-4ff6-b82b-a327a2e3cb63" /> Land of Despair – an add-on for Redshift's *Legacy*
 
-![Land of Despair on a Pocket PC](images/land-of-despair.jpg)
+<div align="center">
+<img width="800" height="480" alt="image" src="https://github.com/user-attachments/assets/dfb78bed-402f-436b-80d8-016632ab92e3" />
+</div>
 
 **Land of Despair** is a fan-made adventure add-on for **Legacy**, the first-person
 party RPG / dungeon crawler for handhelds by the Hungarian studio
@@ -10,7 +12,9 @@ Palm OS, Windows Mobile (Pocket PC) and Symbian.
 After almost twenty years it turned up again in the depths of an old hard drive,
 so here it is, preserved.
 
-![Screenshots](images/LoD.gif)
+<div align="center">
+<img width="480" height="185" alt="image" src="https://github.com/user-attachments/assets/518be289-c514-44cf-b8c9-213a6438f68b" />
+</div>
 
 ## The adventure
 
@@ -86,8 +90,6 @@ story and was also entered through the Town of Decrantes. Its files have not
 
 The original website `landofdespair.net` and the studio site
 `starfishdesign.at` are no longer online.
-
-<p align="left"><img src="images/Redshift.gif" alt="Redshift"></p>
 
 ## License
 
