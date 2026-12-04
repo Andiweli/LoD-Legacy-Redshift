@@ -25,12 +25,22 @@ with evil emperors, tricky mazes, powerful quests and dark worlds.
   **Town of Decrantes** or through **Grendelmoore**
 - Enemies range from **level 1/8 to 7/25**, so you need a well-trained party.
 
-## Version
+## Versions
+
+| Version | Date | Where |
+|---|---|---|
+| 1.0 | July 2006 | Only the trial survives: `trial/LoD_Trial (2006).*` |
+| 1.1, 1.2 | 2006 | Lost |
+| 1.3 | 6 August 2006 | Full version in `full/`, trial in `trial/LoD_Trial.*` |
+| **1.4** | 2026 | [Releases](https://github.com/Andiweli/LoD-Legacy-Redshift/releases): 1.3 cleaned up with the Legacy Editor |
+
+The full version in `full/` is **1.3**. Its first map is byte-identical to the
+one in the 1.3 trial. It was built two hours after that trial, and it was
+still the version on the website in 2008. The files themselves carry no
+release number, because their internal version fields were never raised.
 
 | | |
 |---|---|
-| Version | **1.0** |
-| Build date | 6 August 2006 |
 | Palm database | name `Despair`, type `maps`, creator `Lega` (Legacy), 80 records |
 
 All three full-version packages contain the same map data. The Pocket PC `.cab`
@@ -38,7 +48,7 @@ contains a byte-identical copy of `LoD_Full.pdb`.
 
 ## Files
 
-### `full/`: full version
+### `full/`: full version 1.3
 
 | File | Platform |
 |---|---|
@@ -50,8 +60,8 @@ contains a byte-identical copy of `LoD_Full.pdb`.
 
 | File | Description |
 |---|---|
-| `LoD_Trial.pdb` / `.cab` / `.SIS` | Final trial version (6 August 2006, 8 records) |
-| `LoD_Trial (2006).pdb` / `.cab` / `.SIS` | Earlier trial build (20 July 2006, 32 records) |
+| `LoD_Trial.pdb` / `.cab` / `.SIS` | Trial of version 1.3 (6 August 2006, first map only) |
+| `LoD_Trial (2006).pdb` / `.cab` / `.SIS` | Trial of version 1.0 (20 July 2006, five maps, earlier map layout) |
 
 ## Installation
 
